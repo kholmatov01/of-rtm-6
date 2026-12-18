@@ -1,5 +1,7 @@
 #include "createRDeltaT.H"
 
+const word flowModel(pimple.dict().lookupOrDefault<word>("flowModel", "Original"));
+
 Info<< "Reading field p_rgh\n" << endl;
 volScalarField p_rgh
 (
